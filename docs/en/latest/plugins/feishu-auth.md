@@ -28,10 +28,6 @@ description: This document contains information about the Apache APISIX feishu-a
 #
 -->
 
-<head>
-    <link rel="canonical" href="https://docs.api7.ai/hub/feishu-auth" />
-</head>
-
 ## Description
 
 The `feishu-auth` Plugin authenticates requests using the [Feishu (Lark) OAuth 2.0](https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/authentication-management/access-token/oauth-2.0-overview) authorization flow. Users are redirected to the Feishu login page when unauthenticated. After a successful login, Feishu user information is stored in an encrypted session cookie and optionally forwarded to upstream services via the `X-Userinfo` header.

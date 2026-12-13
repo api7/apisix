@@ -36,7 +36,7 @@ APISIX 的版本号遵循[语义化版本](https://semver.org/lang/zh-CN/)。
 
 ### 升级注意事项和重大更新
 
-在升级之前，请查看 [3.0.0-beta](./CHANGELOG.md#300-beta) 和 [3.0.0](./CHANGELOG.md#300) 中的 Change 部分，以了解 3.0.0 版本的不兼容的修改与重大更新。
+在升级之前，请查看 [3.0.0-beta](https://github.com/apache/apisix/blob/master/docs/zh/latest/CHANGELOG.md#300-beta) 和 [3.0.0](https://github.com/apache/apisix/blob/master/docs/zh/latest/CHANGELOG.md#300) 中的 Change 部分，以了解 3.0.0 版本的不兼容的修改与重大更新。
 
 #### 部署
 

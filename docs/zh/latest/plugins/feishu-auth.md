@@ -29,7 +29,7 @@ description: 本篇文档介绍了 Apache APISIX feishu-auth 插件的相关信�
 -->
 
 <head>
-    <link rel="canonical" href="https://docs.api7.ai/hub/feishu-auth" />
+    <link rel="canonical" href="https://docs.apiseven.com/hub/feishu-auth" />
 </head>
 
 ## 描述
